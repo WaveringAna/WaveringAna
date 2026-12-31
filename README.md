@@ -4,10 +4,6 @@ Connect With Me:
 - 📧 Email: ana@nekomimi.pet
 - 🔐 Signal: meowskullz.42
 
-Hi, I really like decentralization.
+Hi, I really like decentralization. The stuff I make tends to be loved by its users for good developer experience, and that is something I care for
+I usually do my open source work here on tangled: https://tangled.org/nekomimi.pet or https://tangled.org/okami.mom.
 
-DevOps/sysadmin/backend work. Crypto project experience. Can code in whatever.
-
-Direct message me for projects.
-
-My github is usually now a mirror of my tangled here: https://tangled.org/nekomimi.pet/
